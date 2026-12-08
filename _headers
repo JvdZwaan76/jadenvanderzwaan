@@ -11,8 +11,33 @@
   Cache-Control: public, max-age=604800
 
 /*.pdf
+  Content-Type: application/pdf
   Cache-Control: public, max-age=86400, must-revalidate
   X-Robots-Tag: Bingbot: ai-training:disallow
+
+/jaden-van-der-zwaan-resume-letter.pdf
+  Content-Disposition: inline; filename="Jaden-Van-Der-Zwaan-Resume-US-Letter.pdf"
+
+/resume.pdf
+  Content-Disposition: inline; filename="Jaden-Van-Der-Zwaan-Resume-US-Letter.pdf"
+
+/jaden-van-der-zwaan-resume-a4.pdf
+  Content-Disposition: inline; filename="Jaden-Van-Der-Zwaan-Resume-A4.pdf"
+
+/download/jaden-van-der-zwaan-resume-letter.pdf
+  Content-Disposition: attachment; filename="Jaden-Van-Der-Zwaan-Resume-US-Letter.pdf"
+
+/download/jaden-van-der-zwaan-resume-a4.pdf
+  Content-Disposition: attachment; filename="Jaden-Van-Der-Zwaan-Resume-A4.pdf"
+
+/view/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com; worker-src 'self' blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src 'self' data: blob: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; base-uri 'self'; form-action 'none'; frame-ancestors 'self'
+
+/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/js/*
+  Cache-Control: public, max-age=86400
 
 /favicon.ico
   Cache-Control: public, max-age=604800
